@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /pricing-phone.html
+Disallow: /pricing-plain.html
+Disallow: /pricing-quick.html
+Disallow: /pricing-sheet.html
+
+Sitemap: https://www.superiorsnowballs.com/sitemap.xml
